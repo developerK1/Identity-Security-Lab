@@ -1,0 +1,47 @@
+
+<%- include('partials/header', { title: 'Administration' }) %>
+
+<div class="dashboard-layout">
+    <aside class="sidebar">
+        <h2>AuthLab</h2>
+        <nav>
+            <a href="/dashboard">Dashboard</a>
+            <a href="/admin" class="active">Administration</a>
+            <a href="/manager">Management</a>
+            <a href="/login">Sign out</a>
+        </nav>
+    </aside>
+
+    <main class="dashboard-content">
+        <span class="eyebrow">CONTROL CENTRE</span>
+        <h1>Administration</h1>
+        <p class="muted">System administration overview.</p>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <span>Total users</span>
+                <h2>125</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>Active accounts</span>
+                <h2>110</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>Pending requests</span>
+                <h2>08</h2>
+            </div>
+        </div>
+
+        <section class="content-card">
+            <h2>User management</h2>
+            <p>
+                This area will eventually contain user
+                registration, management and access controls.
+            </p>
+        </section>
+    </main>
+</div>
+
+<%- include('partials/footer') %>

@@ -1,0 +1,54 @@
+
+<%- include('partials/header', { title: 'Dashboard' }) %>
+
+<div class="dashboard-layout">
+
+    <aside class="sidebar">
+        <h2>AuthLab</h2>
+
+        <nav>
+            <a href="/dashboard" class="active">Dashboard</a>
+            <a href="/admin">Administration</a>
+            <a href="/manager">Management</a>
+            <a href="/login">Sign out</a>
+        </nav>
+    </aside>
+
+    <main class="dashboard-content">
+        <div class="page-heading">
+            <div>
+                <span class="eyebrow">OVERVIEW</span>
+                <h1>Dashboard</h1>
+                <p class="muted">Welcome to your workspace.</p>
+            </div>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <span>Account status</span>
+                <h2>Active</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>Account type</span>
+                <h2>Standard</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>Access level</span>
+                <h2>Basic</h2>
+            </div>
+        </div>
+
+        <section class="content-card">
+            <h2>Account overview</h2>
+            <p>
+                This is the standard user dashboard.
+                Account information will be populated
+                dynamically in future versions.
+            </p>
+        </section>
+    </main>
+</div>
+
+<%- include('partials/footer') %>
